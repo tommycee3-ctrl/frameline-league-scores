@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-11-29T10:56:55.843Z",
+    "finishedAt": "2026-11-29T10:58:31.078Z",
+    "durationSeconds": 95,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-11-29T10:56:37.313Z",
+    "finishedAt": "2026-11-29T10:58:31.636Z",
+    "durationSeconds": 114,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-11-29T07:08:48.686Z",
     "finishedAt": "2026-11-29T07:10:41.649Z",
     "durationSeconds": 113,
@@ -19992,37 +20021,6 @@
     "startedAt": "2026-11-10T03:02:03.937Z",
     "finishedAt": "2026-11-10T03:05:01.943Z",
     "durationSeconds": 178,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-10T00:10:39.399Z",
-    "finishedAt": "2026-11-10T00:12:22.284Z",
-    "durationSeconds": 103,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 1,
-    "changes": [
-      {
-        "id": "lp-6ace2f1dbcdf642f24243399",
-        "name": "Rolling Thunder 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "5",
-        "sourceUpdated": "10/12/2026"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-10T00:08:14.841Z",
-    "finishedAt": "2026-11-10T00:12:22.737Z",
-    "durationSeconds": 248,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
