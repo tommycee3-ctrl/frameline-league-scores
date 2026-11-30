@@ -1,5 +1,59 @@
 [
   {
+    "startedAt": "2026-11-30T23:19:44.653Z",
+    "finishedAt": "2026-11-30T23:21:49.664Z",
+    "durationSeconds": 125,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 3,
+    "changes": [
+      {
+        "id": "lp-6a80c263a09d0e0071913c83",
+        "name": "Saturday Night Mixed 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "15",
+        "sourceUpdated": "08/14/2026"
+      },
+      {
+        "id": "lp-6a830b98fb63f671392e5ce5",
+        "name": "Monday Senior Men 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "15",
+        "sourceUpdated": "08/16/2026"
+      },
+      {
+        "id": "lp-6ac7fb9b2d694f31242ce3a2",
+        "name": "Regal Six Packers 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "8",
+        "sourceUpdated": "10/07/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-11-30T23:19:17.581Z",
+    "finishedAt": "2026-11-30T23:21:50.026Z",
+    "durationSeconds": 152,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-11-30T14:32:41.570Z",
     "finishedAt": "2026-11-30T14:34:19.623Z",
     "durationSeconds": 98,
@@ -20038,37 +20092,6 @@
     "startedAt": "2026-11-11T08:18:11.950Z",
     "finishedAt": "2026-11-11T08:21:26.302Z",
     "durationSeconds": 194,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-11T01:29:21.720Z",
-    "finishedAt": "2026-11-11T01:31:15.881Z",
-    "durationSeconds": 114,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 1,
-    "changes": [
-      {
-        "id": "lp-6a8f046d53c5f51b7b86e8f1",
-        "name": "Cornbelt 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "11",
-        "sourceUpdated": "08/25/2026"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-11T01:27:30.904Z",
-    "finishedAt": "2026-11-11T01:31:16.408Z",
-    "durationSeconds": 226,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
