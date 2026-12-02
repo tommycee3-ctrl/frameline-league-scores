@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-02T10:42:47.984Z",
+    "finishedAt": "2026-12-02T10:44:20.324Z",
+    "durationSeconds": 92,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6a8f046d53c5f51b7b86e8f1",
+        "name": "Cornbelt 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "14",
+        "sourceUpdated": "08/25/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-02T10:42:26.441Z",
+    "finishedAt": "2026-12-02T10:44:20.773Z",
+    "durationSeconds": 114,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-01T23:34:48.672Z",
     "finishedAt": "2026-12-01T23:36:47.938Z",
     "durationSeconds": 119,
@@ -19696,27 +19734,5 @@
         "error": "Source layout check: standings returned no rows"
       }
     ]
-  },
-  {
-    "startedAt": "2026-11-11T22:46:15.499Z",
-    "finishedAt": "2026-11-12T00:23:37.783Z",
-    "durationSeconds": 5842,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-11T20:00:44.199Z",
-    "finishedAt": "2026-11-11T20:02:11.310Z",
-    "durationSeconds": 87,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
   }
 ]
