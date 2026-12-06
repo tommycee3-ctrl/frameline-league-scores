@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-06T17:12:11.240Z",
+    "finishedAt": "2026-12-06T17:13:59.652Z",
+    "durationSeconds": 108,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-06T17:11:49.157Z",
+    "finishedAt": "2026-12-06T17:14:00.021Z",
+    "durationSeconds": 131,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-06T10:58:41.263Z",
     "finishedAt": "2026-12-06T11:00:31.361Z",
     "durationSeconds": 110,
@@ -14335,45 +14364,6 @@
         "id": "45897",
         "name": "Yesterdays Kids 26-27",
         "error": "Source layout check: standings returned no rows"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-14T14:59:49.358Z",
-    "finishedAt": "2026-11-14T16:36:52.056Z",
-    "durationSeconds": 5823,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-14T09:42:44.399Z",
-    "finishedAt": "2026-11-14T09:43:59.400Z",
-    "durationSeconds": 75,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 2,
-    "changes": [
-      {
-        "id": "lp-6a970dff34a4afbf5c794a8f",
-        "name": "Friday Nighters 26",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "13",
-        "sourceUpdated": "08/20/2026"
-      },
-      {
-        "id": "lp-6a8f046d53c5f51b7b86e8f1",
-        "name": "Cornbelt 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "11",
-        "sourceUpdated": "08/25/2026"
       }
     ]
   }
