@@ -1,5 +1,51 @@
 [
   {
+    "startedAt": "2026-12-07T01:17:07.591Z",
+    "finishedAt": "2026-12-07T01:18:54.795Z",
+    "durationSeconds": 107,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 2,
+    "changes": [
+      {
+        "id": "lp-6a830b98fb63f671392e5ce5",
+        "name": "Monday Senior Men 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "08/16/2026"
+      },
+      {
+        "id": "lp-6a957f7bf97455b04731aa65",
+        "name": "Early Birds 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "14",
+        "sourceUpdated": "08/30/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-07T01:16:40.498Z",
+    "finishedAt": "2026-12-07T01:18:55.231Z",
+    "durationSeconds": 135,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-06T23:23:29.138Z",
     "finishedAt": "2026-12-06T23:25:07.184Z",
     "durationSeconds": 98,
@@ -13460,53 +13506,6 @@
         "id": "130952",
         "name": "Hot Shots Sport Fall 2026",
         "error": "Source layout check: standings returned no rows"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-14T23:27:52.456Z",
-    "finishedAt": "2026-11-15T01:05:01.738Z",
-    "durationSeconds": 5829,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-14T21:28:43.234Z",
-    "finishedAt": "2026-11-14T21:30:19.880Z",
-    "durationSeconds": 97,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 3,
-    "changes": [
-      {
-        "id": "lp-6aa4f2c9895707167ebc13a6",
-        "name": "Tornadoes 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "9",
-        "sourceUpdated": "09/11/2026"
-      },
-      {
-        "id": "lp-6aa4f192a11121a87b92a774",
-        "name": "Cyclones 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "9",
-        "sourceUpdated": "09/11/2026"
-      },
-      {
-        "id": "lp-6aa4ee8999478ed11e5d3be5",
-        "name": "Thunderbolts 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "9",
-        "sourceUpdated": "09/11/2026"
       }
     ]
   }
