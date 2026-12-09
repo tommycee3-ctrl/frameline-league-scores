@@ -1,5 +1,51 @@
 [
   {
+    "startedAt": "2026-12-09T01:54:13.775Z",
+    "finishedAt": "2026-12-09T01:56:19.427Z",
+    "durationSeconds": 126,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 2,
+    "changes": [
+      {
+        "id": "lp-6a8f046d53c5f51b7b86e8f1",
+        "name": "Cornbelt 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "15",
+        "sourceUpdated": "08/25/2026"
+      },
+      {
+        "id": "lp-6ac7fb9b2d694f31242ce3a2",
+        "name": "Regal Six Packers 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "8",
+        "sourceUpdated": "10/07/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-09T01:53:50.281Z",
+    "finishedAt": "2026-12-09T01:56:19.797Z",
+    "durationSeconds": 150,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-08T20:58:15.056Z",
     "finishedAt": "2026-12-08T21:02:00.460Z",
     "durationSeconds": 225,
@@ -10980,27 +11026,5 @@
         "error": "Source layout check: standings returned no rows"
       }
     ]
-  },
-  {
-    "startedAt": "2026-11-15T22:02:17.540Z",
-    "finishedAt": "2026-11-15T23:39:28.882Z",
-    "durationSeconds": 5831,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-15T19:03:55.467Z",
-    "finishedAt": "2026-11-15T19:05:31.070Z",
-    "durationSeconds": 96,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
   }
 ]
