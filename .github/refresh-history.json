@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-09T19:25:27.376Z",
+    "finishedAt": "2026-12-09T19:27:11.003Z",
+    "durationSeconds": 104,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-09T19:21:19.437Z",
+    "finishedAt": "2026-12-09T19:27:11.387Z",
+    "durationSeconds": 352,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-09T14:18:46.325Z",
     "finishedAt": "2026-12-09T14:20:39.262Z",
     "durationSeconds": 113,
@@ -10138,52 +10167,6 @@
         "id": "57554",
         "name": "Tuesday Summer Seniors 2026",
         "error": "Source layout check: standings returned no rows"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-16T08:39:35.033Z",
-    "finishedAt": "2026-11-16T10:16:14.966Z",
-    "durationSeconds": 5800,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "leaguepals",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "leaguepals"
-    ]
-  },
-  {
-    "startedAt": "2026-11-16T03:26:02.753Z",
-    "finishedAt": "2026-11-16T03:27:25.688Z",
-    "durationSeconds": 83,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 2,
-    "changes": [
-      {
-        "id": "lp-6a830b98fb63f671392e5ce5",
-        "name": "Monday Senior Men 26",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "13",
-        "sourceUpdated": "08/16/2026"
-      },
-      {
-        "id": "lp-6a957f7bf97455b04731aa65",
-        "name": "Early Birds 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "11",
-        "sourceUpdated": "08/30/2026"
       }
     ]
   }
