@@ -1,5 +1,51 @@
 [
   {
+    "startedAt": "2026-12-11T01:44:55.542Z",
+    "finishedAt": "2026-12-11T01:46:49.396Z",
+    "durationSeconds": 114,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 2,
+    "changes": [
+      {
+        "id": "lp-6a970dff34a4afbf5c794a8f",
+        "name": "Friday Nighters 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "17",
+        "sourceUpdated": "08/20/2026"
+      },
+      {
+        "id": "lp-6a904a51f09b7f8443e10c94",
+        "name": "Senior Citizens Mixed 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "15",
+        "sourceUpdated": "08/26/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-11T01:42:39.274Z",
+    "finishedAt": "2026-12-11T01:46:49.937Z",
+    "durationSeconds": 251,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-10T20:57:30.190Z",
     "finishedAt": "2026-12-10T20:59:21.757Z",
     "durationSeconds": 112,
@@ -8916,53 +8962,6 @@
         "id": "132277",
         "name": "Nationals League 26-27",
         "error": "Source layout check: standings returned no rows"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-16T22:55:39.886Z",
-    "finishedAt": "2026-11-17T00:33:17.933Z",
-    "durationSeconds": 5858,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-16T20:35:05.345Z",
-    "finishedAt": "2026-11-16T20:36:55.524Z",
-    "durationSeconds": 110,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 3,
-    "changes": [
-      {
-        "id": "lp-6a830b98fb63f671392e5ce5",
-        "name": "Monday Senior Men 26",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "13",
-        "sourceUpdated": "08/16/2026"
-      },
-      {
-        "id": "lp-6a8f046d53c5f51b7b86e8f1",
-        "name": "Cornbelt 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "11",
-        "sourceUpdated": "08/25/2026"
-      },
-      {
-        "id": "lp-6a957f7bf97455b04731aa65",
-        "name": "Early Birds 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "11",
-        "sourceUpdated": "08/30/2026"
       }
     ]
   }
