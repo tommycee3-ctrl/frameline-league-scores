@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-13T00:40:20.862Z",
+    "finishedAt": "2026-12-13T00:42:09.576Z",
+    "durationSeconds": 109,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-13T00:38:05.214Z",
+    "finishedAt": "2026-12-13T00:42:10.058Z",
+    "durationSeconds": 245,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-12T19:02:46.113Z",
     "finishedAt": "2026-12-12T19:04:23.919Z",
     "durationSeconds": 98,
@@ -7334,27 +7363,5 @@
         "error": "Source layout check: standings returned no rows"
       }
     ]
-  },
-  {
-    "startedAt": "2026-11-18T01:59:27.107Z",
-    "finishedAt": "2026-11-18T03:36:57.083Z",
-    "durationSeconds": 5850,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-17T21:21:35.834Z",
-    "finishedAt": "2026-11-17T21:23:07.806Z",
-    "durationSeconds": 92,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
   }
 ]
