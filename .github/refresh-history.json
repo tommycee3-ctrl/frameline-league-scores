@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-16T14:59:48.355Z",
+    "finishedAt": "2026-12-16T15:01:53.448Z",
+    "durationSeconds": 125,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-16T14:58:01.013Z",
+    "finishedAt": "2026-12-16T15:01:53.855Z",
+    "durationSeconds": 233,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-16T07:35:16.712Z",
     "finishedAt": "2026-12-16T07:37:09.497Z",
     "durationSeconds": 113,
@@ -4387,44 +4416,6 @@
     "startedAt": "2026-11-20T08:39:47.360Z",
     "finishedAt": "2026-11-20T08:41:51.257Z",
     "durationSeconds": 124,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-20T05:30:44.957Z",
-    "finishedAt": "2026-11-20T05:32:23.633Z",
-    "durationSeconds": 99,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 1,
-    "changes": [
-      {
-        "id": "lp-6ac7fb9b2d694f31242ce3a2",
-        "name": "Regal Six Packers 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "7",
-        "sourceUpdated": "10/07/2026"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-20T05:30:22.457Z",
-    "finishedAt": "2026-11-20T05:32:24.004Z",
-    "durationSeconds": 122,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
