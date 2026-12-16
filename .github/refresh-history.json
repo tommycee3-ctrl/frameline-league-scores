@@ -1,5 +1,59 @@
 [
   {
+    "startedAt": "2026-12-16T03:51:53.629Z",
+    "finishedAt": "2026-12-16T03:53:38.385Z",
+    "durationSeconds": 105,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 3,
+    "changes": [
+      {
+        "id": "lp-6a970dff34a4afbf5c794a8f",
+        "name": "Friday Nighters 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "08/20/2026"
+      },
+      {
+        "id": "lp-6a8f046d53c5f51b7b86e8f1",
+        "name": "Cornbelt 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "08/25/2026"
+      },
+      {
+        "id": "lp-6ace2f1dbcdf642f24243399",
+        "name": "Rolling Thunder 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "10",
+        "sourceUpdated": "10/12/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-16T03:49:31.436Z",
+    "finishedAt": "2026-12-16T03:53:38.922Z",
+    "durationSeconds": 247,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-15T15:50:54.305Z",
     "finishedAt": "2026-12-15T15:52:44.307Z",
     "durationSeconds": 110,
@@ -4835,37 +4889,6 @@
         "id": "121897",
         "name": "Pky. Wed. Srs. 26",
         "error": "Source layout check: standings returned no rows"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-19T23:38:45.615Z",
-    "finishedAt": "2026-11-20T01:16:17.541Z",
-    "durationSeconds": 5852,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [],
-    "deferredLeagues": []
-  },
-  {
-    "startedAt": "2026-11-19T18:53:18.195Z",
-    "finishedAt": "2026-11-19T18:55:10.981Z",
-    "durationSeconds": 113,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 1,
-    "changes": [
-      {
-        "id": "lp-6a904a51f09b7f8443e10c94",
-        "name": "Senior Citizens Mixed 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "13",
-        "sourceUpdated": "08/26/2026"
       }
     ]
   }
