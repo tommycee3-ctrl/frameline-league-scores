@@ -1,5 +1,59 @@
 [
   {
+    "startedAt": "2026-12-17T00:16:12.519Z",
+    "finishedAt": "2026-12-17T00:17:55.091Z",
+    "durationSeconds": 103,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 3,
+    "changes": [
+      {
+        "id": "lp-6a904a51f09b7f8443e10c94",
+        "name": "Senior Citizens Mixed 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "08/26/2026"
+      },
+      {
+        "id": "lp-6ac7fb9b2d694f31242ce3a2",
+        "name": "Regal Six Packers 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "10",
+        "sourceUpdated": "10/07/2026"
+      },
+      {
+        "id": "lp-6aecf4b557a5de1a61c1cdd6",
+        "name": "Nate Okerbloom Memorial 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "7",
+        "sourceUpdated": "11/04/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-17T00:14:38.676Z",
+    "finishedAt": "2026-12-17T00:17:55.622Z",
+    "durationSeconds": 197,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-16T22:33:51.454Z",
     "finishedAt": "2026-12-16T22:35:45.365Z",
     "durationSeconds": 114,
@@ -4387,35 +4441,6 @@
     "startedAt": "2026-11-20T21:01:52.676Z",
     "finishedAt": "2026-11-20T21:03:58.569Z",
     "durationSeconds": 126,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-20T17:21:03.975Z",
-    "finishedAt": "2026-11-20T17:22:40.125Z",
-    "durationSeconds": 96,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-11-20T17:20:19.175Z",
-    "finishedAt": "2026-11-20T17:22:40.618Z",
-    "durationSeconds": 141,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
