@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-18T06:50:38.607Z",
+    "finishedAt": "2026-12-18T06:52:42.595Z",
+    "durationSeconds": 124,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-18T06:48:14.032Z",
+    "finishedAt": "2026-12-18T06:52:43.021Z",
+    "durationSeconds": 269,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-18T02:41:05.349Z",
     "finishedAt": "2026-12-18T02:43:00.367Z",
     "durationSeconds": 115,
@@ -4360,44 +4389,6 @@
   {
     "startedAt": "2026-11-22T09:53:42.573Z",
     "finishedAt": "2026-11-22T09:55:47.895Z",
-    "durationSeconds": 125,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-22T05:06:57.976Z",
-    "finishedAt": "2026-11-22T05:08:40.392Z",
-    "durationSeconds": 102,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 1,
-    "changes": [
-      {
-        "id": "lp-6a80c263a09d0e0071913c83",
-        "name": "Saturday Night Mixed 26",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "14",
-        "sourceUpdated": "08/14/2026"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-22T05:06:35.284Z",
-    "finishedAt": "2026-11-22T05:08:40.762Z",
     "durationSeconds": 125,
     "mode": "known leagues",
     "scope": "all",
