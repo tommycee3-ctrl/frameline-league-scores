@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-18T01:24:46.647Z",
+    "finishedAt": "2026-12-18T01:26:42.399Z",
+    "durationSeconds": 116,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6a970dff34a4afbf5c794a8f",
+        "name": "Friday Nighters 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "17",
+        "sourceUpdated": "08/20/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-18T01:22:55.555Z",
+    "finishedAt": "2026-12-18T01:26:42.817Z",
+    "durationSeconds": 227,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-17T23:29:06.859Z",
     "finishedAt": "2026-12-17T23:31:01.159Z",
     "durationSeconds": 114,
@@ -4361,35 +4399,6 @@
     "startedAt": "2026-11-22T02:19:24.305Z",
     "finishedAt": "2026-11-22T02:21:30.622Z",
     "durationSeconds": 126,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-21T23:58:09.883Z",
-    "finishedAt": "2026-11-21T23:59:36.327Z",
-    "durationSeconds": 86,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-11-21T23:57:48.248Z",
-    "finishedAt": "2026-11-21T23:59:36.863Z",
-    "durationSeconds": 109,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
