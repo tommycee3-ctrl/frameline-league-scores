@@ -1,5 +1,67 @@
 [
   {
+    "startedAt": "2026-12-19T02:45:09.839Z",
+    "finishedAt": "2026-12-19T02:46:56.413Z",
+    "durationSeconds": 107,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 4,
+    "changes": [
+      {
+        "id": "lp-6a80c263a09d0e0071913c83",
+        "name": "Saturday Night Mixed 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "18",
+        "sourceUpdated": "08/14/2026"
+      },
+      {
+        "id": "lp-6aa4f2c9895707167ebc13a6",
+        "name": "Tornadoes 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "14",
+        "sourceUpdated": "09/11/2026"
+      },
+      {
+        "id": "lp-6aa4f192a11121a87b92a774",
+        "name": "Cyclones 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "14",
+        "sourceUpdated": "09/11/2026"
+      },
+      {
+        "id": "lp-6aa4ee8999478ed11e5d3be5",
+        "name": "Thunderbolts 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "14",
+        "sourceUpdated": "09/11/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-19T02:43:22.993Z",
+    "finishedAt": "2026-12-19T02:46:57.041Z",
+    "durationSeconds": 214,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-18T23:46:56.748Z",
     "finishedAt": "2026-12-18T23:48:48.036Z",
     "durationSeconds": 111,
@@ -4344,35 +4406,6 @@
     "startedAt": "2026-11-23T08:55:25.779Z",
     "finishedAt": "2026-11-23T08:57:25.881Z",
     "durationSeconds": 120,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-23T03:13:49.591Z",
-    "finishedAt": "2026-11-23T03:15:22.627Z",
-    "durationSeconds": 93,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-11-23T03:13:29.239Z",
-    "finishedAt": "2026-11-23T03:15:23.177Z",
-    "durationSeconds": 114,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
