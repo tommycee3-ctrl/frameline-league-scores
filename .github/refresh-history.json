@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-20T05:34:15.267Z",
+    "finishedAt": "2026-12-20T05:36:00.106Z",
+    "durationSeconds": 105,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6a80c263a09d0e0071913c83",
+        "name": "Saturday Night Mixed 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "18",
+        "sourceUpdated": "08/14/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-20T05:32:33.419Z",
+    "finishedAt": "2026-12-20T05:36:00.736Z",
+    "durationSeconds": 207,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-20T02:02:14.427Z",
     "finishedAt": "2026-12-20T02:04:07.140Z",
     "durationSeconds": 113,
@@ -4376,35 +4414,6 @@
     "startedAt": "2026-11-25T19:01:18.818Z",
     "finishedAt": "2026-11-25T19:03:18.010Z",
     "durationSeconds": 119,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-25T13:37:56.723Z",
-    "finishedAt": "2026-11-25T13:39:46.439Z",
-    "durationSeconds": 110,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-11-25T13:37:34.683Z",
-    "finishedAt": "2026-11-25T13:39:46.810Z",
-    "durationSeconds": 132,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
