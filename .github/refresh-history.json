@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-21T07:10:41.555Z",
+    "finishedAt": "2026-12-21T07:12:40.461Z",
+    "durationSeconds": 119,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6a957f7bf97455b04731aa65",
+        "name": "Early Birds 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "08/30/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-21T07:08:03.319Z",
+    "finishedAt": "2026-12-21T07:12:40.888Z",
+    "durationSeconds": 278,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-21T02:45:05.058Z",
     "finishedAt": "2026-12-21T02:46:59.997Z",
     "durationSeconds": 115,
@@ -4358,35 +4396,6 @@
     "startedAt": "2026-11-27T14:54:46.949Z",
     "finishedAt": "2026-11-27T14:56:56.763Z",
     "durationSeconds": 130,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-27T11:28:16.674Z",
-    "finishedAt": "2026-11-27T11:29:48.365Z",
-    "durationSeconds": 92,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-11-27T11:27:47.497Z",
-    "finishedAt": "2026-11-27T11:29:48.904Z",
-    "durationSeconds": 121,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
