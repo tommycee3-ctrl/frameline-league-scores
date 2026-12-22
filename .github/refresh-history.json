@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-22T01:48:57.235Z",
+    "finishedAt": "2026-12-22T01:51:00.911Z",
+    "durationSeconds": 124,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6ace2f1dbcdf642f24243399",
+        "name": "Rolling Thunder 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "11",
+        "sourceUpdated": "10/12/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-22T01:46:29.338Z",
+    "finishedAt": "2026-12-22T01:51:01.434Z",
+    "durationSeconds": 272,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-21T23:21:21.377Z",
     "finishedAt": "2026-12-21T23:23:09.893Z",
     "durationSeconds": 109,
@@ -4343,35 +4381,6 @@
     "startedAt": "2026-11-28T10:55:57.512Z",
     "finishedAt": "2026-11-28T10:57:48.171Z",
     "durationSeconds": 111,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-11-28T04:48:36.294Z",
-    "finishedAt": "2026-11-28T04:50:13.242Z",
-    "durationSeconds": 97,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-11-28T04:48:15.270Z",
-    "finishedAt": "2026-11-28T04:50:13.700Z",
-    "durationSeconds": 118,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
