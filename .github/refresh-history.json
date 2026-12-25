@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-25T01:44:49.231Z",
+    "finishedAt": "2026-12-25T01:46:48.241Z",
+    "durationSeconds": 119,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-25T01:42:26.513Z",
+    "finishedAt": "2026-12-25T01:46:48.675Z",
+    "durationSeconds": 262,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-25T00:35:47.203Z",
     "finishedAt": "2026-12-25T00:37:28.899Z",
     "durationSeconds": 102,
@@ -4175,35 +4204,6 @@
     "startedAt": "2026-12-04T17:05:20.779Z",
     "finishedAt": "2026-12-04T17:08:59.054Z",
     "durationSeconds": 218,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-04T10:08:47.161Z",
-    "finishedAt": "2026-12-04T10:10:43.159Z",
-    "durationSeconds": 116,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-12-04T10:08:26.869Z",
-    "finishedAt": "2026-12-04T10:10:43.707Z",
-    "durationSeconds": 137,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
