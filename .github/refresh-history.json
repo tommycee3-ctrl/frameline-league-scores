@@ -1,5 +1,51 @@
 [
   {
+    "startedAt": "2026-12-28T20:41:33.914Z",
+    "finishedAt": "2026-12-28T20:43:23.436Z",
+    "durationSeconds": 110,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 2,
+    "changes": [
+      {
+        "id": "lp-6a830b98fb63f671392e5ce5",
+        "name": "Monday Senior Men 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "19",
+        "sourceUpdated": "08/16/2026"
+      },
+      {
+        "id": "lp-6a957f7bf97455b04731aa65",
+        "name": "Early Birds 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "17",
+        "sourceUpdated": "08/30/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-28T20:39:38.358Z",
+    "finishedAt": "2026-12-28T20:43:24.081Z",
+    "durationSeconds": 226,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-28T12:22:00.661Z",
     "finishedAt": "2026-12-28T12:23:57.054Z",
     "durationSeconds": 116,
@@ -4081,35 +4127,6 @@
     "startedAt": "2026-12-10T20:54:39.124Z",
     "finishedAt": "2026-12-10T20:59:22.139Z",
     "durationSeconds": 283,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-10T08:24:59.383Z",
-    "finishedAt": "2026-12-10T08:26:46.835Z",
-    "durationSeconds": 107,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-12-10T08:23:13.085Z",
-    "finishedAt": "2026-12-10T08:26:47.282Z",
-    "durationSeconds": 214,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
