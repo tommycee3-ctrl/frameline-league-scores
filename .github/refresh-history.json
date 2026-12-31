@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-31T08:32:13.069Z",
+    "finishedAt": "2026-12-31T08:34:08.576Z",
+    "durationSeconds": 116,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6a8f046d53c5f51b7b86e8f1",
+        "name": "Cornbelt 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "18",
+        "sourceUpdated": "08/25/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-31T08:29:45.710Z",
+    "finishedAt": "2026-12-31T08:34:08.998Z",
+    "durationSeconds": 263,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-31T03:02:46.389Z",
     "finishedAt": "2026-12-31T03:04:37.295Z",
     "durationSeconds": 111,
@@ -3948,35 +3986,6 @@
     "startedAt": "2026-12-16T14:58:01.013Z",
     "finishedAt": "2026-12-16T15:01:53.855Z",
     "durationSeconds": 233,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-16T07:35:16.712Z",
-    "finishedAt": "2026-12-16T07:37:09.497Z",
-    "durationSeconds": 113,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-12-16T07:31:47.487Z",
-    "finishedAt": "2026-12-16T07:37:09.905Z",
-    "durationSeconds": 322,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
