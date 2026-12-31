@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-31T22:19:14.305Z",
+    "finishedAt": "2026-12-31T22:21:05.145Z",
+    "durationSeconds": 111,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 0,
+    "changes": []
+  },
+  {
+    "startedAt": "2026-12-31T22:17:12.358Z",
+    "finishedAt": "2026-12-31T22:21:05.597Z",
+    "durationSeconds": 233,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-31T18:07:10.360Z",
     "finishedAt": "2026-12-31T18:09:01.614Z",
     "durationSeconds": 111,
@@ -3932,60 +3961,6 @@
     "startedAt": "2026-12-17T02:44:25.891Z",
     "finishedAt": "2026-12-17T02:48:21.600Z",
     "durationSeconds": 236,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-17T00:16:12.519Z",
-    "finishedAt": "2026-12-17T00:17:55.091Z",
-    "durationSeconds": 103,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 3,
-    "changes": [
-      {
-        "id": "lp-6a904a51f09b7f8443e10c94",
-        "name": "Senior Citizens Mixed 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "16",
-        "sourceUpdated": "08/26/2026"
-      },
-      {
-        "id": "lp-6ac7fb9b2d694f31242ce3a2",
-        "name": "Regal Six Packers 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "10",
-        "sourceUpdated": "10/07/2026"
-      },
-      {
-        "id": "lp-6aecf4b557a5de1a61c1cdd6",
-        "name": "Nate Okerbloom Memorial 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "7",
-        "sourceUpdated": "11/04/2026"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-12-17T00:14:38.676Z",
-    "finishedAt": "2026-12-17T00:17:55.622Z",
-    "durationSeconds": 197,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
