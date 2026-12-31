@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2026-12-31T01:34:44.647Z",
+    "finishedAt": "2026-12-31T01:36:49.552Z",
+    "durationSeconds": 125,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6aecf4b557a5de1a61c1cdd6",
+        "name": "Nate Okerbloom Memorial 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "7",
+        "sourceUpdated": "11/04/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2026-12-31T01:32:22.448Z",
+    "finishedAt": "2026-12-31T01:36:49.993Z",
+    "durationSeconds": 268,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-30T22:29:58.966Z",
     "finishedAt": "2026-12-30T22:32:10.971Z",
     "durationSeconds": 132,
@@ -3964,35 +4002,6 @@
     "startedAt": "2026-12-16T03:49:31.436Z",
     "finishedAt": "2026-12-16T03:53:38.922Z",
     "durationSeconds": 247,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-15T15:50:54.305Z",
-    "finishedAt": "2026-12-15T15:52:44.307Z",
-    "durationSeconds": 110,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-12-15T15:48:17.942Z",
-    "finishedAt": "2026-12-15T15:52:44.929Z",
-    "durationSeconds": 267,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
