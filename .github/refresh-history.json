@@ -1,5 +1,43 @@
 [
   {
+    "startedAt": "2027-01-01T02:49:38.288Z",
+    "finishedAt": "2027-01-01T02:51:32.141Z",
+    "durationSeconds": 114,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 1,
+    "changes": [
+      {
+        "id": "lp-6a970dff34a4afbf5c794a8f",
+        "name": "Friday Nighters 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "18",
+        "sourceUpdated": "08/20/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2027-01-01T02:47:31.173Z",
+    "finishedAt": "2027-01-01T02:51:32.546Z",
+    "durationSeconds": 241,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2026-12-31T23:29:03.841Z",
     "finishedAt": "2026-12-31T23:31:03.018Z",
     "durationSeconds": 119,
@@ -3932,35 +3970,6 @@
     "startedAt": "2026-12-17T08:55:38.995Z",
     "finishedAt": "2026-12-17T08:59:18.603Z",
     "durationSeconds": 220,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-17T06:03:40.530Z",
-    "finishedAt": "2026-12-17T06:05:31.237Z",
-    "durationSeconds": 111,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 0,
-    "changes": []
-  },
-  {
-    "startedAt": "2026-12-17T06:01:24.167Z",
-    "finishedAt": "2026-12-17T06:05:31.910Z",
-    "durationSeconds": 248,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
