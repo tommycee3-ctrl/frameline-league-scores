@@ -1,5 +1,67 @@
 [
   {
+    "startedAt": "2027-01-02T00:00:22.359Z",
+    "finishedAt": "2027-01-02T00:02:29.846Z",
+    "durationSeconds": 127,
+    "mode": "LeaguePals leagues",
+    "leaguesChecked": 12,
+    "changeCount": 4,
+    "changes": [
+      {
+        "id": "lp-6a80c263a09d0e0071913c83",
+        "name": "Saturday Night Mixed 26",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "19",
+        "sourceUpdated": "08/14/2026"
+      },
+      {
+        "id": "lp-6aa4f2c9895707167ebc13a6",
+        "name": "Tornadoes 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "09/11/2026"
+      },
+      {
+        "id": "lp-6aa4f192a11121a87b92a774",
+        "name": "Cyclones 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "09/11/2026"
+      },
+      {
+        "id": "lp-6aa4ee8999478ed11e5d3be5",
+        "name": "Thunderbolts 26-27",
+        "area": "Council Bluffs",
+        "center": "Bowlero Council Bluffs - 763",
+        "week": "16",
+        "sourceUpdated": "09/11/2026"
+      }
+    ]
+  },
+  {
+    "startedAt": "2027-01-01T23:58:59.902Z",
+    "finishedAt": "2027-01-02T00:02:30.332Z",
+    "durationSeconds": 210,
+    "mode": "known leagues",
+    "scope": "all",
+    "source": "official report fallback",
+    "checkedCount": 170,
+    "changeCount": 0,
+    "changes": [],
+    "failures": [
+      {
+        "stage": "source",
+        "error": "Refresh stage exited before completing"
+      }
+    ],
+    "deferredLeagues": [
+      "source"
+    ]
+  },
+  {
     "startedAt": "2027-01-01T20:25:02.088Z",
     "finishedAt": "2027-01-01T20:27:02.018Z",
     "durationSeconds": 120,
@@ -3924,52 +3986,6 @@
     "startedAt": "2026-12-17T23:27:25.807Z",
     "finishedAt": "2026-12-17T23:31:01.767Z",
     "durationSeconds": 216,
-    "mode": "known leagues",
-    "scope": "all",
-    "source": "official report fallback",
-    "checkedCount": 170,
-    "changeCount": 0,
-    "changes": [],
-    "failures": [
-      {
-        "stage": "source",
-        "error": "Refresh stage exited before completing"
-      }
-    ],
-    "deferredLeagues": [
-      "source"
-    ]
-  },
-  {
-    "startedAt": "2026-12-17T22:02:43.510Z",
-    "finishedAt": "2026-12-17T22:04:40.872Z",
-    "durationSeconds": 117,
-    "mode": "LeaguePals leagues",
-    "leaguesChecked": 12,
-    "changeCount": 2,
-    "changes": [
-      {
-        "id": "lp-6a8f046d53c5f51b7b86e8f1",
-        "name": "Cornbelt 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "16",
-        "sourceUpdated": "08/25/2026"
-      },
-      {
-        "id": "lp-6a904a51f09b7f8443e10c94",
-        "name": "Senior Citizens Mixed 26-27",
-        "area": "Council Bluffs",
-        "center": "Bowlero Council Bluffs - 763",
-        "week": "16",
-        "sourceUpdated": "08/26/2026"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-12-17T22:00:17.958Z",
-    "finishedAt": "2026-12-17T22:04:41.294Z",
-    "durationSeconds": 263,
     "mode": "known leagues",
     "scope": "all",
     "source": "official report fallback",
